@@ -13,10 +13,9 @@ import io.cucumber.junit.CucumberOptions;
 				"pretty",
 				"io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm",
 				"html:target/cucumber-reports.html",
-				"json:target/cucumber.json",
 				"com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:"
 		},
-		monochrome = true
+        		tags = "@FooterLinks"
 )
 public class TestRunnner {
 
